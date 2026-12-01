@@ -1,7 +1,7 @@
 {
   "manifestVersion": "1.0.6",
-  "gameVersion": "v1.4",
-  "acceptedGameVersions": "v1.4",
+  "gameVersion": "1.5",
+  "acceptedGameVersions": "1.5",
   "testGameVersions": "1.6",
   "dataPacks": [
     {
