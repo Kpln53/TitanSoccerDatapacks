@@ -1,5 +1,5 @@
 {
-  "manifestVersion": "1.0.9",
+  "manifestVersion": "1.0.10",
   "gameVersion": "1.6",
   "acceptedGameVersions": "1.6",
   "testGameVersions": "",
@@ -7,15 +7,15 @@
     {
       "id": "titan_datapack_v1",
       "name": "Titan Data Pack",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "author": "TitanSoccer",
       "description": "Güncel takım renkleri ve logoları.",
-      "downloadUrl": "https://raw.githubusercontent.com/Kpln53/TitanSoccerDatapacks/main/titan_datapack_1.1.2.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/Kpln53/TitanSoccerDatapacks/main/titan_datapack_1.1.3.zip",
       "logoUrl": "",
       "leagueCount": 34,
       "teamCount": 603,
       "playerCount": 16003,
-      "fileSize": 20949294,
+      "fileSize": 20949894,
       "isDownloaded": false
     }
   ],
