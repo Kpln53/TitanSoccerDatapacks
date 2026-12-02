@@ -1,5 +1,5 @@
 {
-  "manifestVersion": "1.0.6",
+  "manifestVersion": "1.0.7",
   "gameVersion": "1.5",
   "acceptedGameVersions": "1.5",
   "testGameVersions": "1.6",
@@ -19,5 +19,21 @@
       "isDownloaded": false
     }
   ],
-  "testDataPacks": []
+  "testDataPacks": [
+    {
+      "id": "titan_datapack_v1",
+      "name": "Titan Data Pack",
+      "version": "1.1.1",
+      "author": "TitanSoccer",
+      "description": "Sıralama arşivleri ve güncel takım logoları.",
+      "downloadUrl": "https://raw.githubusercontent.com/Kpln53/TitanSoccerDatapacks/main/titan_datapack_1.1.1.zip",
+      "logoUrl": "",
+      "leagueCount": 34,
+      "teamCount": 603,
+      "playerCount": 16003,
+      "fileSize": 20012436,
+      "isDownloaded": false,
+      "gameVersions": "1.6"
+    }
+  ]
 }
