@@ -1,8 +1,8 @@
 {
-  "manifestVersion": "1.0.10",
+  "manifestVersion": "1.0.11",
   "gameVersion": "1.6",
   "acceptedGameVersions": "1.6",
-  "testGameVersions": "",
+  "testGameVersions": "1.6.1",
   "dataPacks": [
     {
       "id": "titan_datapack_v1",
