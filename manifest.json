@@ -1,5 +1,5 @@
 {
-  "manifestVersion": "1.0.16",
+  "manifestVersion": "1.0.17",
   "gameVersion": "1.6.1",
   "acceptedGameVersions": "1.6.1",
   "testGameVersions": "1.7",
@@ -23,15 +23,15 @@
     {
       "id": "titan_datapack_v1",
       "name": "Titan Data Pack",
-      "version": "1.1.8",
+      "version": "1.1.9",
       "author": "TitanSoccer",
       "description": "Güncel kadrolar, mevkiler, bütçeler, teknik direktörler ve logolar.",
-      "downloadUrl": "https://raw.githubusercontent.com/Kpln53/TitanSoccerDatapacks/main/titan_datapack_1.1.8.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/Kpln53/TitanSoccerDatapacks/main/titan_datapack_1.1.9.zip",
       "logoUrl": "",
       "leagueCount": 34,
       "teamCount": 603,
       "playerCount": 17040,
-      "fileSize": 22141657,
+      "fileSize": 22660411,
       "isDownloaded": false,
       "gameVersions": "1.7"
     }
